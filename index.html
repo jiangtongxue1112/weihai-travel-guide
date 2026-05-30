@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>威海荣成4天3晚亲子旅行手册 V7</title>
+<style>
+:root {
+  --primary: #0d6efd;
+  --primary-light: #e7f1ff;
+  --primary-dark: #0a58ca;
+  --accent: #ff6f00;
+  --accent-light: #fff3e0;
+  --success: #198754;
+  --success-light: #d1e7dd;
+  --warning: #ffc107;
+  --warning-light: #fff3cd;
+  --danger: #dc3545;
+  --danger-light: #f8d7da;
+  --info: #0dcaf0;
+  --info-light: #cff4fc;
+  --purple: #6f42c1;
+  --purple-light: #e8dff5;
+  --card: #ffffff;
+  --text: #212529;
+  --text-secondary: #6c757d;
+  --bg: #f0f2f5;
+  --border: #dee2e6;
+  --shadow: 0 2px 12px rgba(0,0,0,.08);
+  --shadow-hover: 0 8px 25px rgba(0,0,0,.12);
+  --radius: 14px;
+  --radius-sm: 10px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:15px;}
+.container{max-width:1100px;margin:auto;padding:20px;}
+a{color:var(--primary);text-decoration:none;}
+a:hover{text-decoration:underline;}
+
+/* ── 导航 ── */
+.toc{background:var(--card);border-radius:var(--radius);padding:16px 24px;margin-bottom:20px;box-shadow:var(--shadow);position:sticky;top:8px;z-index:100;border:1px solid var(--border);}
+.toc summary{font-weight:700;font-size:15px;color:var(--primary);cursor:pointer;list-style:none;}
+.toc summary::-webkit-details-marker{display:none;}
+.toc-grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+.toc-grid a{color:var(--primary);font-size:13px;padding:5px 12px;border-radius:20px;background:var(--primary-light);transition:all .2s;white-space:nowrap;}
+.toc-grid a:hover{background:var(--primary);color:#fff;text-decoration:none;}
+
+/* ── Header ── */
+header{background:linear-gradient(135deg,#0a3d91 0%,#0d6efd 50%,#4dabf7 100%);color:#fff;padding:44px 40px;border-radius:var(--radius);margin-bottom:20px;box-shadow:var(--shadow);position:relative;overflow:hidden;}
+header::before{content:"";position:absolute;top:-80px;right:-80px;width:250px;height:250px;background:rgba(255,255,255,.06);border-radius:50%;}
+header::after{content:"";position:absolute;bottom:-60px;left:30%;width:180px;height:180px;background:rgba(255,255,255,.04);border-radius:50%;}
+header h1{font-size:30px;margin-bottom:8px;position:relative;}
+header>p{opacity:.9;font-size:14px;position:relative;}
+.header-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px;margin-top:18px;position:relative;}
+.header-cell{background:rgba(255,255,255,.13);backdrop-filter:blur(4px);padding:10px 14px;border-radius:10px;font-size:13px;}
+.header-cell strong{display:block;font-size:12px;opacity:.75;margin-bottom:1px;}
+
+/* ── 卡片 ── */
+.card{background:var(--card);padding:26px;border-radius:var(--radius);margin-bottom:20px;box-shadow:var(--shadow);}
+.section-title{font-size:20px;font-weight:700;color:var(--primary);margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--primary-light);display:flex;align-items:center;gap:8px;}
+.section-title .icon{font-size:22px;}
+.sub-title{font-size:17px;font-weight:700;color:var(--primary-dark);margin:18px 0 10px;padding-left:12px;border-left:4px solid var(--primary);}
+
+/* ── 表格 ── */
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;}
+th{background:var(--primary-light);color:var(--primary-dark);font-weight:600;}
+th,td{border:1px solid var(--border);padding:9px 12px;text-align:left;}
+tr:nth-child(even) td{background:#f8f9fa;}
+
+/* ── 标签 ── */
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:600;margin:2px 4px 2px 0;}
+.tag-must{background:#dc3545;color:#fff;}
+.tag-rec{background:var(--primary);color:#fff;}
+.tag-opt{background:var(--text-secondary);color:#fff;}
+.tag-s{background:var(--accent);color:#fff;}
+.tag-a{background:var(--primary);color:#fff;}
+.tag-b{background:var(--text-secondary);color:#fff;}
+
+/* ── 景点卡片 ── */
+.spot-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:12px;}
+.spot{border:1px solid var(--border);border-radius:var(--radius);padding:20px;transition:transform .2s,box-shadow .2s;position:relative;}
+.spot:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.spot.rank-s{border-left:5px solid var(--accent);}
+.spot.rank-a{border-left:5px solid var(--primary);}
+.spot.rank-b{border-left:5px solid var(--text-secondary);}
+.spot-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px;}
+.spot-name{font-size:16px;font-weight:700;}
+.spot-stars{color:#ffa000;letter-spacing:1px;font-size:14px;}
+.spot-meta{font-size:13px;color:var(--text-secondary);margin:4px 0;}
+.spot-desc{font-size:13px;color:var(--text-secondary);margin-top:6px;line-height:1.6;}
+.spot-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;}
+.spot-tag{background:#f5f5f5;padding:2px 8px;border-radius:12px;font-size:11px;color:var(--text-secondary);}
+.spot-img{border-radius:10px;overflow:hidden;margin-top:10px;background:var(--primary-light);}
+.spot-img img{width:100%;height:220px;object-fit:cover;display:block;}
+.spot-img.tall img{height:300px;}
+.spot-img .img-caption{font-size:11px;color:var(--text-secondary);text-align:center;padding:6px;background:#f8f9fa;}
+
+/* ── 距离矩阵 ── */
+.dist-table th,.dist-table td{text-align:center;font-size:13px;padding:8px;}
+
+/* ── 目标 ── */
+.goal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-top:10px;}
+.goal-item{background:var(--primary-light);color:var(--primary-dark);padding:12px;border-radius:10px;text-align:center;font-weight:600;font-size:14px;}
+.avoid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin-top:10px;}
+.avoid-item{background:var(--danger-light);color:var(--danger);padding:10px 14px;border-radius:10px;font-size:13px;font-weight:500;}
+
+/* ── 天气 ── */
+.weather-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0;}
+.weather-item{background:linear-gradient(135deg,#e7f1ff,#b6d4fe);padding:16px;border-radius:12px;text-align:center;}
+.weather-item .date{font-size:13px;color:var(--text-secondary);}
+.weather-item .temp{font-size:20px;font-weight:700;color:var(--primary-dark);margin:4px 0;}
+.weather-item .desc{font-size:12px;color:var(--text-secondary);}
+.dress-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;}
+.dress-box{background:#f8f9fa;padding:16px;border-radius:10px;}
+.dress-box h4{margin-bottom:6px;color:var(--primary);font-size:15px;}
+
+/* ── 时间线 ── */
+.timeline{border-left:4px solid var(--primary);padding-left:22px;margin-top:12px;}
+.tl-item{margin-bottom:20px;position:relative;}
+.tl-item::before{content:"";position:absolute;left:-30px;top:6px;width:12px;height:12px;background:var(--primary);border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 3px var(--primary-light);}
+.tl-time{font-weight:700;color:var(--primary);font-size:14px;}
+.tl-title{font-weight:600;font-size:15px;margin:2px 0;}
+.tl-desc{font-size:13px;color:var(--text-secondary);}
+.tl-box{background:#f8f9fa;padding:12px 14px;border-radius:8px;margin-top:6px;font-size:13px;}
+.tl-box strong{color:var(--primary-dark);}
+.tl-nap{background:var(--purple-light);border-left:4px solid var(--purple);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:8px;font-size:13px;color:#4a148c;}
+.tl-tip{background:var(--warning-light);border-left:4px solid var(--warning);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:8px;font-size:13px;}
+
+/* ── 餐厅卡片 ── */
+.rest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:8px;}
+.rest-card{border:1px solid var(--border);border-radius:10px;padding:12px;font-size:13px;}
+.rest-card .rname{font-weight:700;font-size:14px;margin-bottom:4px;}
+.rest-card .rprice{color:var(--accent);font-weight:600;}
+
+/* ── 赶海 ── */
+.ganhai-box{background:linear-gradient(135deg,#e0f7fa,#b2ebf2);border-radius:var(--radius);padding:22px;margin-top:12px;}
+
+/* ── 美食榜 ── */
+.food-rank{counter-reset:foodrank;}
+.food-rank-item{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.food-rank-item:last-child{border-bottom:none;}
+.food-rank-item::before{counter-increment:foodrank;content:counter(foodrank);display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-weight:700;font-size:13px;flex-shrink:0;}
+.food-rank-item:nth-child(-n+3)::before{background:var(--accent);color:#fff;}
+.food-rank-item:nth-child(n+4)::before{background:#e9ecef;color:var(--text);}
+.food-info{flex:1;}
+.food-name{font-weight:700;}
+.food-detail{font-size:12px;color:var(--text-secondary);}
+
+/* ── 酒店 ── */
+.hotel-list{display:grid;gap:14px;margin-top:12px;}
+.hotel-card{border:1px solid var(--border);border-radius:var(--radius);padding:18px;display:grid;grid-template-columns:1fr auto;gap:12px;}
+.hotel-card.recommended{border-color:var(--accent);border-width:2px;background:var(--accent-light);}
+.hotel-name{font-size:16px;font-weight:700;}
+.hotel-price{font-size:22px;font-weight:800;color:var(--accent);text-align:right;}
+.hotel-price small{font-size:12px;color:var(--text-secondary);font-weight:400;}
+.hotel-meta{font-size:13px;color:var(--text-secondary);margin-top:4px;}
+.hotel-pros{color:var(--success);font-size:13px;}
+.hotel-cons{color:var(--danger);font-size:13px;}
+.hotel-img{background:var(--primary-light);border:2px dashed var(--primary);border-radius:8px;padding:16px;text-align:center;color:var(--primary);font-size:12px;margin-top:8px;}
+
+/* ── 预算 ── */
+.budget-total{background:linear-gradient(135deg,#d1e7dd,#a3cfbb);padding:20px;border-radius:var(--radius);text-align:center;margin-top:14px;}
+.budget-total .amount{font-size:28px;font-weight:800;color:var(--success);}
+
+/* ── 装备 ── */
+.equip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px;}
+.equip-box{background:#f8f9fa;padding:16px;border-radius:10px;}
+.equip-box h4{margin-bottom:8px;color:var(--primary);font-size:14px;}
+.equip-box li{font-size:13px;margin-bottom:3px;}
+
+/* ── 雨天 ── */
+.rain-plan{background:var(--info-light);border-left:5px solid var(--info);padding:16px 20px;border-radius:0 var(--radius) var(--radius) 0;margin-top:12px;}
+.rain-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px;}
+
+/* ── 注意事项 ── */
+.notice{background:var(--warning-light);border-left:5px solid var(--warning);padding:16px 20px;border-radius:0 var(--radius) var(--radius) 0;}
+
+/* ── Footer ── */
+.footer{text-align:center;margin-top:36px;padding:20px;color:var(--text-secondary);font-size:12px;}
+
+ul{padding-left:20px;}
+ul li{margin-bottom:3px;}
+
+/* ── 响应式 ── */
+@media(max-width:768px){
+  .container{padding:12px;}
+  header{padding:28px 20px;}
+  header h1{font-size:22px;}
+  .header-grid{grid-template-columns:1fr 1fr;}
+  .weather-grid{grid-template-columns:1fr 1fr;}
+  .spot-list{grid-template-columns:1fr;}
+  .dress-grid,.rain-cols,.hotel-card{grid-template-columns:1fr;}
+  .equip-grid{grid-template-columns:1fr;}
+  .rest-grid{grid-template-columns:1fr;}
+  .toc-grid a{font-size:12px;padding:4px 8px;}
+  .dist-table{font-size:11px;}
+  .dist-table th,.dist-table td{padding:5px 3px;}
+}
+
+/* ── 打印 ── */
+@media print{
+  body{background:#fff;font-size:12px;line-height:1.6;}
+  .container{padding:0;max-width:100%;}
+  .toc{display:none;}
+  header{background:#0d6efd!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:24px;border-radius:0;}
+  .card{box-shadow:none;border:1px solid #ddd;break-inside:avoid;margin-bottom:12px;padding:16px;}
+  .spot:hover{transform:none;box-shadow:none;}
+  .spot-img,.hotel-img{border:1px solid #ccc;}
+  .budget-total{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- ===== 导航 ===== -->
+<details class="toc" open>
+<summary>目录导航</summary>
+<div class="toc-grid">
+  <a href="#overview">旅行总览</a>
+  <a href="#goals">旅行目标</a>
+  <a href="#spots-wh">威海景点</a>
+  <a href="#spots-rc">荣成景点</a>
+  <a href="#distance">距离地图</a>
+  <a href="#weather">天气穿衣</a>
+  <a href="#day1">Day1</a>
+  <a href="#day2">Day2</a>
+  <a href="#day3">Day3</a>
+  <a href="#day4">Day4</a>
+  <a href="#ganhai">赶海攻略</a>
+  <a href="#food-wh">威海必吃</a>
+  <a href="#food-rc">荣成必吃</a>
+  <a href="#hotel">酒店推荐</a>
+  <a href="#budget">预算明细</a>
+  <a href="#equip">装备清单</a>
+  <a href="#rain">雨天方案</a>
+</div>
+</details>
+
+<!-- ===== Header ===== -->
+<header>
+<h1>威海荣成 4天3晚 亲子旅行作战手册</h1>
+<p>V7 &mdash; 可直接按时间执行的亲子旅行手册，不需要二次查攻略</p>
+<div class="header-grid">
+  <div class="header-cell"><strong>出行时间</strong>6.4（周四）— 6.7（周日）</div>
+  <div class="header-cell"><strong>出行人员</strong>2大1小（3岁儿童）</div>
+  <div class="header-cell"><strong>长途交通</strong>高铁 北京⇄威海/荣成</div>
+  <div class="header-cell"><strong>当地交通</strong>网约车 / 出租车</div>
+  <div class="header-cell"><strong>酒店预算</strong>300～500元/晚</div>
+  <div class="header-cell"><strong>总预算</strong>5,000～7,000元</div>
+</div>
+</header>
+
+<!-- ===== 旅行总览 ===== -->
+<div class="card" id="overview">
+<h2 class="section-title"><span class="icon">&#128203;</span> 旅行总览</h2>
+<table>
+<tr><th>日期</th><th>城市</th><th>主题</th><th>住宿</th></tr>
+<tr><td>Day1 6.4 周四</td><td>北京→威海</td><td>国际海水浴场 + 火炬八街 + 韩乐坊</td><td>威海（1晚）</td></tr>
+<tr><td>Day2 6.5 周五</td><td>威海→荣成</td><td>悦海公园 + 赶海体验</td><td>荣成（1晚）</td></tr>
+<tr><td>Day3 6.6 周六</td><td>荣成</td><td>神雕山动物园 + 海驴岛 + 那香海</td><td>荣成（1晚）</td></tr>
+<tr><td>Day4 6.7 周日</td><td>荣成→北京</td><td>摩天岭索道 + 成山头 + 返京</td><td>—</td></tr>
+</table>
+</div>
+
+<!-- ===== 旅行目标 ===== -->
+<div class="card" id="goals">
+<h2 class="section-title"><span class="icon">&#127919;</span> 旅行目标</h2>
+<h3 class="sub-title">核心体验（儿童优先）</h3>
+<div class="goal-grid">
+  <div class="goal-item">看动物</div>
+  <div class="goal-item">喂海鸥</div>
+  <div class="goal-item">坐船</div>
+  <div class="goal-item">玩沙</div>
+  <div class="goal-item">赶海</div>
+  <div class="goal-item">看海景</div>
+</div>
+<h3 class="sub-title">坚决避免</h3>
+<div class="avoid-grid">
+  <div class="avoid-item">特种兵打卡暴走</div>
+  <div class="avoid-item">高频换酒店</div>
+  <div class="avoid-item">每天多个跨城移动</div>
+  <div class="avoid-item">长时间步行</div>
+</div>
+</div>
+
+<!-- ===== 威海景点清单 ===== -->
+<div class="card" id="spots-wh">
+<h2 class="section-title"><span class="icon">&#127961;</span> 威海景点完整清单</h2>
+
+<div class="spot-list">
+
+<div class="spot rank-s">
+  <div class="spot-head">
+    <div><span class="tag tag-must">必去</span><span class="tag tag-s">S级</span></div>
+  </div>
+  <div class="spot-name">国际海水浴场</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9733; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <div class="spot-meta">位置：威海市环翠区 &nbsp;|&nbsp; 游玩：2小时 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">威海最知名的沙滩，沙质细腻、海水清澈，浅滩区域适合小朋友踏浪玩沙。设施完善，有更衣室和冲水设备。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">沙滩质量优秀</span>
+    <span class="spot-tag">浅滩安全</span>
+    <span class="spot-tag">适合儿童放电</span>
+    <span class="spot-tag">免费</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=400&fit=crop&q=80" alt="国际海水浴场 — 细沙海滩" loading="lazy"><div class="img-caption">示意图 · 国际海水浴场（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-a">
+  <div class="spot-head">
+    <div><span class="tag tag-rec">推荐</span><span class="tag tag-a">A级</span></div>
+  </div>
+  <div class="spot-name">火炬八街</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9734;&#9734;</div>
+  <div class="spot-meta">位置：威海市环翠区 &nbsp;|&nbsp; 游玩：30分钟 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">网红打卡街区，面朝大海的小路，彩色路牌适合拍照。距国际海水浴场很近，可顺路打卡。停留不需太久。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">网红打卡</span>
+    <span class="spot-tag">顺路</span>
+    <span class="spot-tag">免费</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&h=400&fit=crop&q=80" alt="火炬八街 — 面朝大海的彩色街道" loading="lazy"><div class="img-caption">示意图 · 火炬八街（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-a">
+  <div class="spot-head">
+    <div><span class="tag tag-rec">推荐</span><span class="tag tag-a">A级</span></div>
+  </div>
+  <div class="spot-name">韩乐坊</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9733;&#9734;</div>
+  <div class="spot-meta">位置：威海市环翠区 &nbsp;|&nbsp; 游玩：2小时 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">韩国风情街区，有韩餐、夜市小吃、韩国商品。晚上氛围好，适合带小朋友吃吃逛逛。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">韩国风情</span>
+    <span class="spot-tag">夜市美食</span>
+    <span class="spot-tag">适合晚餐</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee?w=800&h=400&fit=crop&q=80" alt="韩乐坊 — 韩国风情夜市" loading="lazy"><div class="img-caption">示意图 · 韩乐坊（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-a">
+  <div class="spot-head">
+    <div><span class="tag tag-rec">推荐</span><span class="tag tag-a">A级</span></div>
+  </div>
+  <div class="spot-name">悦海公园 / 幸福门</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9733;&#9734;</div>
+  <div class="spot-meta">位置：威海市中心海滨 &nbsp;|&nbsp; 游玩：1～1.5小时 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">海边公园，有栈道、草坪、海景。幸福门是威海标志性建筑，二选一即可。节奏轻松，适合带推车散步。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">海滨栈道</span>
+    <span class="spot-tag">推车友好</span>
+    <span class="spot-tag">免费</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&h=400&fit=crop&q=80" alt="悦海公园 — 海滨栈道" loading="lazy"><div class="img-caption">示意图 · 悦海公园（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-b">
+  <div class="spot-head">
+    <div><span class="tag tag-opt">可选</span><span class="tag tag-b">B级</span></div>
+  </div>
+  <div class="spot-name">威海公园 / 海源公园</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9734;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9734;&#9734;</div>
+  <div class="spot-meta">位置：威海市区沿海 &nbsp;|&nbsp; 游玩：1小时 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">海边带状公园，适合散步看海，但特色不突出。如果行程宽裕可以顺路看看，不需要专程前往。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">散步看海</span>
+    <span class="spot-tag">免费</span>
+    <span class="spot-tag">不需专程</span>
+  </div>
+</div>
+
+<div class="spot rank-b">
+  <div class="spot-head">
+    <div><span class="tag tag-opt">可选</span><span class="tag tag-b">B级</span></div>
+  </div>
+  <div class="spot-name">刘公岛</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9734;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9734;&#9734;&#9734;</div>
+  <div class="spot-meta">位置：威海市区码头坐船 &nbsp;|&nbsp; 游玩：半天 &nbsp;|&nbsp; 3岁偏小</div>
+  <div class="spot-desc">甲午战争纪念地，历史价值高但对3岁儿童吸引力有限。需坐船+步行较多，本次行程不建议安排。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">历史文化</span>
+    <span class="spot-tag">步行多</span>
+    <span class="spot-tag">3岁不推荐</span>
+  </div>
+</div>
+
+</div>
+</div>
+
+<!-- ===== 荣成景点清单 ===== -->
+<div class="card" id="spots-rc">
+<h2 class="section-title"><span class="icon">&#127965;</span> 荣成景点完整清单</h2>
+
+<div class="spot-list">
+
+<div class="spot rank-s">
+  <div class="spot-head">
+    <div><span class="tag tag-must">必去</span><span class="tag tag-s">S级</span></div>
+  </div>
+  <div class="spot-name">神雕山野生动物世界</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9733; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <div class="spot-meta">位置：荣成市西霞口 &nbsp;|&nbsp; 游玩：4～6小时（半天+） &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">依山傍海的大型野生动物园，是本次行程的核心亲子景点。有长颈鹿、大象、猛兽区、猴山、海洋动物区等，动物种类丰富。路线单向通行，推车可走全程。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">长颈鹿</span>
+    <span class="spot-tag">猛兽区</span>
+    <span class="spot-tag">海豹表演</span>
+    <span class="spot-tag">海洋动物</span>
+    <span class="spot-tag">推车可走</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=800&h=400&fit=crop&q=80" alt="神雕山野生动物世界 — 长颈鹿" loading="lazy"><div class="img-caption">示意图 · 神雕山野生动物世界（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-s">
+  <div class="spot-head">
+    <div><span class="tag tag-must">必去</span><span class="tag tag-s">S级</span></div>
+  </div>
+  <div class="spot-name">海驴岛</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9733; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <div class="spot-meta">位置：荣成市西霞口 &nbsp;|&nbsp; 游玩：2～3小时 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">坐船出海去小岛，沿途可以喂海鸥，是孩子最期待的体验之一。岛上海鸥成群，海景壮观。注意风浪大时可能停航。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">坐船出海</span>
+    <span class="spot-tag">喂海鸥</span>
+    <span class="spot-tag">海岛体验</span>
+    <span class="spot-tag">注意风浪</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1480506132288-68f7705954bd?w=800&h=400&fit=crop&q=80" alt="海驴岛 — 海鸥飞翔" loading="lazy"><div class="img-caption">示意图 · 海驴岛（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-s">
+  <div class="spot-head">
+    <div><span class="tag tag-must">必去</span><span class="tag tag-s">S级</span></div>
+  </div>
+  <div class="spot-name">那香海钻石沙滩</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9733; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+  <div class="spot-meta">位置：荣成市那香海 &nbsp;|&nbsp; 游玩：2小时 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">沙质极细的海滩，号称"钻石沙滩"，日落时分景色绝美。沙滩平坦开阔，适合小朋友自由奔跑玩耍。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">细沙海滩</span>
+    <span class="spot-tag">看日落</span>
+    <span class="spot-tag">玩沙</span>
+    <span class="spot-tag">免费</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1414609245224-afa02bfb3fda?w=800&h=400&fit=crop&q=80" alt="那香海钻石沙滩 — 海滩日落" loading="lazy"><div class="img-caption">示意图 · 那香海钻石沙滩（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-a">
+  <div class="spot-head">
+    <div><span class="tag tag-rec">推荐</span><span class="tag tag-a">A级</span></div>
+  </div>
+  <div class="spot-name">成山头（天尽头）</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9734;&#9734;</div>
+  <div class="spot-meta">位置：荣成市成山镇 &nbsp;|&nbsp; 游玩：2小时 &nbsp;|&nbsp; 适合3岁（需推车）</div>
+  <div class="spot-desc">中国大陆最东端，号称"天尽头"。海景壮观，但步行路线较长，需要推车辅助。景区内有始皇庙等历史遗迹。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">中国最东端</span>
+    <span class="spot-tag">海景壮观</span>
+    <span class="spot-tag">步行较多</span>
+    <span class="spot-tag">需推车</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&h=400&fit=crop&q=80" alt="成山头 — 海边悬崖" loading="lazy"><div class="img-caption">示意图 · 成山头（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-a">
+  <div class="spot-head">
+    <div><span class="tag tag-rec">推荐</span><span class="tag tag-a">A级</span></div>
+  </div>
+  <div class="spot-name">摩天岭索道</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9733;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9733;&#9734;</div>
+  <div class="spot-meta">位置：荣成市西霞口 &nbsp;|&nbsp; 游玩：1小时 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">跨海索道，空中俯瞰海景和山景，体验感强。单程约15分钟，小朋友会很兴奋。建议和成山头一起安排。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">跨海索道</span>
+    <span class="spot-tag">海景俯瞰</span>
+    <span class="spot-tag">体验感强</span>
+  </div>
+  <div class="spot-img"><img src="https://images.unsplash.com/photo-1527004013197-933c4bb611b3?w=800&h=400&fit=crop&q=80" alt="摩天岭索道 — 跨海索道" loading="lazy"><div class="img-caption">示意图 · 摩天岭索道（图源 Unsplash）</div></div>
+</div>
+
+<div class="spot rank-b">
+  <div class="spot-head">
+    <div><span class="tag tag-opt">可选</span><span class="tag tag-b">B级</span></div>
+  </div>
+  <div class="spot-name">东楮岛</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9733;&#9734;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9733;&#9734;&#9734;</div>
+  <div class="spot-meta">位置：荣成市 &nbsp;|&nbsp; 游玩：2小时 &nbsp;|&nbsp; 适合3岁</div>
+  <div class="spot-desc">海草房村落，保存完好的传统渔村，适合拍照。但位置偏远，本次行程时间有限，列为可选。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">海草房</span>
+    <span class="spot-tag">位置偏远</span>
+  </div>
+</div>
+
+<div class="spot rank-b">
+  <div class="spot-head">
+    <div><span class="tag tag-opt">可选</span><span class="tag tag-b">B级</span></div>
+  </div>
+  <div class="spot-name">烟墩角（天鹅湖）</div>
+  <div class="spot-stars">推荐 &#9733;&#9733;&#9734;&#9734;&#9734; &nbsp; 亲子 &#9733;&#9733;&#9734;&#9734;&#9734;</div>
+  <div class="spot-meta">位置：荣成市 &nbsp;|&nbsp; 游玩：2小时 &nbsp;|&nbsp; 6月无天鹅</div>
+  <div class="spot-desc">冬季天鹅栖息地，11月至3月是最佳观赏期。6月没有天鹅，本次不建议安排。</div>
+  <div class="spot-tags">
+    <span class="spot-tag">冬季最佳</span>
+    <span class="spot-tag">6月不推荐</span>
+  </div>
+</div>
+
+</div>
+</div>
+
+<!-- ===== 距离地图 ===== -->
+<div class="card" id="distance">
+<h2 class="section-title"><span class="icon">&#128506;</span> 景点距离与交通时间</h2>
+
+<h3 class="sub-title">核心景点距离矩阵（打车时间）</h3>
+<table class="dist-table">
+<tr>
+  <th></th>
+  <th>国际海水浴场</th>
+  <th>韩乐坊</th>
+  <th>威海站</th>
+  <th>神雕山</th>
+  <th>海驴岛码头</th>
+  <th>成山头</th>
+  <th>那香海</th>
+</tr>
+<tr>
+  <td><strong>国际海水浴场</strong></td>
+  <td>—</td><td>15分钟</td><td>20分钟</td><td>1.5小时</td><td>1.5小时</td><td>1.5小时</td><td>1小时</td>
+</tr>
+<tr>
+  <td><strong>韩乐坊</strong></td>
+  <td>15分钟</td><td>—</td><td>10分钟</td><td>1.5小时</td><td>1.5小时</td><td>1.5小时</td><td>1小时</td>
+</tr>
+<tr>
+  <td><strong>神雕山</strong></td>
+  <td>1.5小时</td><td>1.5小时</td><td>1.5小时</td><td>—</td><td>10分钟</td><td>20分钟</td><td>40分钟</td>
+</tr>
+<tr>
+  <td><strong>海驴岛码头</strong></td>
+  <td>1.5小时</td><td>1.5小时</td><td>1.5小时</td><td>10分钟</td><td>—</td><td>15分钟</td><td>35分钟</td>
+</tr>
+<tr>
+  <td><strong>成山头</strong></td>
+  <td>1.5小时</td><td>1.5小时</td><td>1.5小时</td><td>20分钟</td><td>15分钟</td><td>—</td><td>30分钟</td>
+</tr>
+<tr>
+  <td><strong>那香海</strong></td>
+  <td>1小时</td><td>1小时</td><td>1小时</td><td>40分钟</td><td>35分钟</td><td>30分钟</td><td>—</td>
+</tr>
+</table>
+
+<h3 class="sub-title">关键路线</h3>
+<table>
+<tr><th>路线</th><th>方式</th><th>耗时</th><th>备注</th></tr>
+<tr><td>北京 → 威海</td><td>高铁</td><td>约4～5小时</td><td>上午出发中午到</td></tr>
+<tr><td>威海 → 荣成</td><td>高铁</td><td>约30分钟</td><td>也可打车约1小时</td></tr>
+<tr><td>荣成 → 北京</td><td>高铁</td><td>约5小时</td><td>下午返程</td></tr>
+<tr><td>神雕山 → 海驴岛码头</td><td>打车</td><td>约10分钟</td><td>非常近，同一景区群</td></tr>
+<tr><td>海驴岛码头 → 那香海</td><td>打车</td><td>约35分钟</td><td>Day3下午顺路</td></tr>
+<tr><td>酒店（西霞口）→ 成山头</td><td>打车</td><td>约20分钟</td><td>Day4上午</td></tr>
+</table>
+</div>
+
+<!-- ===== 天气与穿衣 ===== -->
+<div class="card" id="weather">
+<h2 class="section-title"><span class="icon">&#9728;&#65039;</span> 天气与穿衣建议</h2>
+<div class="weather-grid">
+  <div class="weather-item">
+    <div class="date">6月4日 周四</div>
+    <div class="temp">18～26&#8451;</div>
+    <div class="desc">多云 &nbsp; 南风3级</div>
+    <div class="desc" style="color:var(--success);">适合赶海</div>
+  </div>
+  <div class="weather-item">
+    <div class="date">6月5日 周五</div>
+    <div class="temp">19～27&#8451;</div>
+    <div class="desc">晴 &nbsp; 南风2-3级</div>
+    <div class="desc" style="color:var(--success);">适合赶海</div>
+  </div>
+  <div class="weather-item">
+    <div class="date">6月6日 周六</div>
+    <div class="temp">19～27&#8451;</div>
+    <div class="desc">晴 &nbsp; 南风2级</div>
+    <div class="desc" style="color:var(--success);">适合赶海</div>
+  </div>
+  <div class="weather-item">
+    <div class="date">6月7日 周日</div>
+    <div class="temp">18～26&#8451;</div>
+    <div class="desc">多云 &nbsp; 东风3级</div>
+    <div class="desc" style="color:var(--success);">适合赶海</div>
+  </div>
+</div>
+<div class="dress-grid">
+  <div class="dress-box">
+    <h4>成人穿搭</h4>
+    <ul>
+      <li>短袖 + 防晒衣（海边必备）</li>
+      <li>运动鞋（景区步行）+ 拖鞋（沙滩）</li>
+      <li>薄外套（早晚海风凉）</li>
+      <li>墨镜 + 帽子</li>
+    </ul>
+  </div>
+  <div class="dress-box">
+    <h4>儿童穿搭</h4>
+    <ul>
+      <li>短袖 + 薄长裤</li>
+      <li>防晒帽（宽檐）</li>
+      <li>凉鞋 + 运动鞋各一双</li>
+      <li>备用衣物 2套（玩水必湿）</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- ===== Day1 ===== -->
+<div class="card" id="day1">
+<h2 class="section-title"><span class="icon">1&#65039;&#8419;</span> Day1 6月4日 周四 &mdash; 北京→威海</h2>
+
+<div class="timeline">
+
+<div class="tl-item">
+  <div class="tl-time">07:30</div>
+  <div class="tl-title">北京南站出发</div>
+  <div class="tl-desc">高铁约4～5小时，孩子可在车上午睡</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">12:30</div>
+  <div class="tl-title">抵达威海站</div>
+  <div class="tl-desc">打车前往酒店放行李，约10分钟</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">13:30</div>
+  <div class="tl-title">午餐</div>
+  <div class="tl-box">
+    <strong>推荐菜：</strong>石锅拌饭、韩式烤肉、冷面<br>
+    <strong>人均：</strong>60～100元 &nbsp;|&nbsp; <strong>儿童：</strong>石锅拌饭适合小朋友
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">新村府韩餐</div><div>韩乐坊内</div><div class="rprice">人均80元</div><div>距酒店近</div></div>
+    <div class="rest-card"><div class="rname">金草帽韩式烤肉</div><div>韩乐坊</div><div class="rprice">人均90元</div><div>烤肉品质好</div></div>
+    <div class="rest-card"><div class="rname">妈妈的味道韩餐</div><div>韩乐坊附近</div><div class="rprice">人均70元</div><div>家庭氛围好</div></div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">15:00 - 17:00</div>
+  <div class="tl-title">国际海水浴场</div>
+  <div class="tl-desc">游玩2小时 &mdash; 玩沙、踏浪、拍照。浅水区安全，带上沙滩玩具。</div>
+  <div class="tl-box">
+    <strong>注意：</strong>带好防晒霜、备用衣物，玩水后冲洗（浴场有公共冲水）<br>
+    <strong>推车：</strong>沙滩上推车不好走，建议在入口处寄放
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">17:30</div>
+  <div class="tl-title">火炬八街</div>
+  <div class="tl-desc">距海水浴场打车5分钟，停留30分钟拍照打卡</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">18:30</div>
+  <div class="tl-title">晚餐 + 韩乐坊夜市</div>
+  <div class="tl-box">
+    <strong>推荐菜：</strong>海肠捞饭、鲅鱼水饺、韩式炸鸡<br>
+    <strong>人均：</strong>80～120元 &nbsp;|&nbsp; <strong>儿童：</strong>鲅鱼水饺、炸鸡适合
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">一品鲜海鲜</div><div>韩乐坊附近</div><div class="rprice">人均100元</div><div>海肠捞饭招牌</div></div>
+    <div class="rest-card"><div class="rname">韩味坊</div><div>韩乐坊内</div><div class="rprice">人均80元</div><div>韩式炸鸡好评</div></div>
+    <div class="rest-card"><div class="rname">老码头海鲜</div><div>韩乐坊步行5分钟</div><div class="rprice">人均90元</div><div>本地人常去</div></div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">20:30</div>
+  <div class="tl-title">回酒店休息</div>
+</div>
+
+</div>
+
+<div class="tl-nap">&#128164; 儿童午睡安排：高铁途中完成（约09:30～11:30）</div>
+<div class="tl-tip">&#9888;&#65039; 注意事项：海水浴场玩水后注意保暖，海风吹湿衣服后体感会凉。提前备好干毛巾和换洗衣物。</div>
+</div>
+
+<!-- ===== Day2 ===== -->
+<div class="card" id="day2">
+<h2 class="section-title"><span class="icon">2&#65039;&#8419;</span> Day2 6月5日 周五 &mdash; 威海→荣成</h2>
+
+<div class="timeline">
+
+<div class="tl-item">
+  <div class="tl-time">08:00</div>
+  <div class="tl-title">早餐</div>
+  <div class="tl-box">
+    <strong>推荐：</strong>海参小米粥、油条豆浆、包子<br>
+    <strong>人均：</strong>20～40元 &nbsp;|&nbsp; <strong>儿童：</strong>小米粥、包子适合
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">酒店含早</div><div>最方便</div><div class="rprice">免费</div><div>首选</div></div>
+    <div class="rest-card"><div class="rname">威海老字号早餐</div><div>韩乐坊附近</div><div class="rprice">人均25元</div><div>包子油条豆浆</div></div>
+    <div class="rest-card"><div class="rname">海参小米粥店</div><div>威海站周边</div><div class="rprice">人均35元</div><div>威海特色早餐</div></div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">09:00 - 10:30</div>
+  <div class="tl-title">悦海公园 或 幸福门（二选一）</div>
+  <div class="tl-desc">海边轻松散步1～1.5小时，推车友好，拍照留念</div>
+  <div class="tl-box">
+    <strong>攻略：</strong>悦海公园有栈道和草坪，更适合小朋友跑动；幸福门更适合拍照打卡
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">11:00</div>
+  <div class="tl-title">午餐 &mdash; 胶东海鲜</div>
+  <div class="tl-box">
+    <strong>推荐菜：</strong>鲅鱼水饺、海鲜面、蒸海鲜拼盘<br>
+    <strong>人均：</strong>80～120元 &nbsp;|&nbsp; <strong>儿童：</strong>水饺和面条适合
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">大鱼岛海鲜饺子</div><div>威海市区</div><div class="rprice">人均80元</div><div>鲅鱼水饺招牌</div></div>
+    <div class="rest-card"><div class="rname">渔码头海鲜城</div><div>威海站附近</div><div class="rprice">人均100元</div><div>出发前顺路</div></div>
+    <div class="rest-card"><div class="rname">小石岛海鲜市场</div><div>市区</div><div class="rprice">人均100元</div><div>自选海鲜加工</div></div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">12:30</div>
+  <div class="tl-title">退房出发 → 荣成</div>
+  <div class="tl-desc">高铁约30分钟 或 打车约1小时。孩子可在途中午睡。</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">14:00</div>
+  <div class="tl-title">荣成酒店入住</div>
+  <div class="tl-desc">放行李、休整。孩子继续午睡至15:00。</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">16:30 - 18:30</div>
+  <div class="tl-title">赶海体验</div>
+  <div class="tl-desc">推荐区域：那香海附近海滩或当地渔村礁石区</div>
+  <div class="tl-box">
+    <strong>赶海时间：</strong>退潮前后2小时最佳，提前查潮汐表<br>
+    <strong>可捡：</strong>小螃蟹、海螺、蛤蜊、海带<br>
+    <strong>装备：</strong>小桶、铲子、手套、防滑鞋<br>
+    <strong>注意：</strong>看好孩子，礁石区注意防滑
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">19:00</div>
+  <div class="tl-title">晚餐 &mdash; 荣成海鲜</div>
+  <div class="tl-box">
+    <strong>推荐菜：</strong>海胆蒸蛋、海菜包子、梭子蟹、蒜蓉扇贝<br>
+    <strong>人均：</strong>80～150元 &nbsp;|&nbsp; <strong>儿童：</strong>海胆蒸蛋滑嫩适合小朋友
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">渔家乐（当地）</div><div>西霞口/酒店附近</div><div class="rprice">人均100元</div><div>新鲜实惠</div></div>
+    <div class="rest-card"><div class="rname">好运角海鲜</div><div>成山镇</div><div class="rprice">人均120元</div><div>本地口碑</div></div>
+    <div class="rest-card"><div class="rname">渔民码头</div><div>西霞口附近</div><div class="rprice">人均100元</div><div>活海鲜现做</div></div>
+  </div>
+</div>
+
+</div>
+
+<div class="tl-nap">&#128164; 儿童午睡安排：12:30～14:30 交通途中 + 酒店</div>
+<div class="tl-tip">&#9888;&#65039; 注意事项：赶海注意查潮汐表，退潮时间会影响赶海体验。礁石区湿滑，建议穿防滑鞋。</div>
+</div>
+
+<!-- ===== Day3 ===== -->
+<div class="card" id="day3">
+<h2 class="section-title"><span class="icon">3&#65039;&#8419;</span> Day3 6月6日 周六 &mdash; 荣成核心亲子日</h2>
+
+<div class="timeline">
+
+<div class="tl-item">
+  <div class="tl-time">07:30</div>
+  <div class="tl-title">早餐</div>
+  <div class="tl-box">
+    <strong>推荐：</strong>包子、馒头、小米粥、鸡蛋<br>
+    <strong>人均：</strong>15～30元 &nbsp;|&nbsp; <strong>儿童：</strong>粥和包子适合，吃饱出发
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">酒店含早</div><div>最方便</div><div class="rprice">免费</div><div>首选</div></div>
+    <div class="rest-card"><div class="rname">西霞口早餐店</div><div>景区附近</div><div class="rprice">人均20元</div><div>包子馒头粥</div></div>
+    <div class="rest-card"><div class="rname">成山镇早市</div><div>成山镇</div><div class="rprice">人均15元</div><div>当地早餐摊</div></div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">08:30</div>
+  <div class="tl-title">出发前往神雕山</div>
+  <div class="tl-desc">打车约20分钟</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">09:00 - 13:00</div>
+  <div class="tl-title">第一站：神雕山野生动物世界</div>
+  <div class="tl-box">
+    <strong>推荐路线：</strong>入口 → 猛兽区 → 猴山 → 草食区（长颈鹿）→ 海洋动物区 → 出口<br>
+    <strong>游玩时长：</strong>4小时左右，带推车走全程<br>
+    <strong>攻略：</strong>
+    <ul style="margin-top:6px;">
+      <li>入园尽量早（9点开门），避开中午暴晒</li>
+      <li>长颈鹿区可以近距离互动，是孩子最喜欢的区域</li>
+      <li>海洋动物区有海豹表演，注意表演时间</li>
+      <li>园区内有小卖部和简餐，可以在园内解决午餐</li>
+      <li>全程单向通行，不能回头，合理安排体力</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">13:00</div>
+  <div class="tl-title">午餐 &mdash; 园区内或出口附近</div>
+  <div class="tl-box">
+    <strong>推荐菜：</strong>炒饼、炖鱼、农家炒菜、面条<br>
+    <strong>人均：</strong>60～100元 &nbsp;|&nbsp; <strong>儿童：</strong>面条和炒饭适合
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">神雕山园区餐厅</div><div>园区内</div><div class="rprice">人均80元</div><div>方便不用出园</div></div>
+    <div class="rest-card"><div class="rname">西霞口农家院</div><div>出口步行5分钟</div><div class="rprice">人均70元</div><div>炖鱼招牌</div></div>
+    <div class="rest-card"><div class="rname">好客渔家</div><div>西霞口村</div><div class="rprice">人均60元</div><div>实惠量大</div></div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">14:00 - 14:30</div>
+  <div class="tl-title">车上短暂休息</div>
+  <div class="tl-desc">从神雕山打车到海驴岛码头约10分钟，孩子车上眯一下</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">14:30 - 17:00</div>
+  <div class="tl-title">第二站：海驴岛</div>
+  <div class="tl-box">
+    <strong>游玩方式：</strong>码头坐船出海，沿途喂海鸥，登岛后环岛步行<br>
+    <strong>攻略：</strong>
+    <ul style="margin-top:6px;">
+      <li>提前买好火腿肠（喂海鸥用），码头也有卖但贵</li>
+      <li>坐船约20分钟，孩子会很兴奋</li>
+      <li>岛上步行约1小时，部分路段台阶多</li>
+      <li>风大时注意保暖，帽子系好防风</li>
+      <li>最后一班船约16:30，注意返程时间</li>
+    </ul>
+    <strong>注意：</strong>风浪大时可能停航，提前查询
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">17:30 - 19:30</div>
+  <div class="tl-title">第三站：那香海钻石沙滩</div>
+  <div class="tl-desc">打车约35分钟到达。看日落、玩沙、拍照。</div>
+  <div class="tl-box">
+    <strong>攻略：</strong>日落约19:00，提前到达占好位置<br>
+    <strong>注意：</strong>备好干衣物，孩子玩沙必湿
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">20:00</div>
+  <div class="tl-title">晚餐 &mdash; 渔家菜</div>
+  <div class="tl-box">
+    <strong>预算：</strong>约100元/人
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">那香海渔家</div><div>那香海附近</div><div class="rprice">人均100元</div><div>新鲜渔家菜</div></div>
+    <div class="rest-card"><div class="rname">海边人家</div><div>那香海</div><div class="rprice">人均90元</div><div>海菜包子好</div></div>
+    <div class="rest-card"><div class="rname">酒店附近海鲜</div><div>酒店周边</div><div class="rprice">人均100元</div><div>回酒店方便</div></div>
+  </div>
+</div>
+
+</div>
+
+<div class="tl-nap">&#128164; 儿童午睡安排：14:00左右车上短暂休息（神雕山→海驴岛码头途中）</div>
+<div class="tl-tip">&#9888;&#65039; 注意事项：今天是最充实的一天，神雕山会比较累，注意孩子体力。如果孩子太累，那香海可以缩短或改天。海驴岛最后一班船约16:30。</div>
+</div>
+
+<!-- ===== Day4 ===== -->
+<div class="card" id="day4">
+<h2 class="section-title"><span class="icon">4&#65039;&#8419;</span> Day4 6月7日 周日 &mdash; 返京日</h2>
+
+<div class="timeline">
+
+<div class="tl-item">
+  <div class="tl-time">07:30</div>
+  <div class="tl-title">早餐 + 退房</div>
+  <div class="tl-box">
+    <strong>推荐：</strong>包子、粥、鸡蛋，吃饱出发<br>
+    <strong>人均：</strong>15～30元 &nbsp;|&nbsp; 行李寄存酒店或随身带
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">酒店含早</div><div>最方便</div><div class="rprice">免费</div><div>首选</div></div>
+    <div class="rest-card"><div class="rname">西霞口早餐店</div><div>酒店附近</div><div class="rprice">人均20元</div><div>包子馒头粥</div></div>
+    <div class="rest-card"><div class="rname">成山镇早市</div><div>成山镇</div><div class="rprice">人均15元</div><div>本地早餐</div></div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">08:30 - 09:30</div>
+  <div class="tl-title">摩天岭索道</div>
+  <div class="tl-desc">跨海索道，空中俯瞰海景，约1小时</div>
+  <div class="tl-box">
+    <strong>攻略：</strong>单程约15分钟，建议来回都坐索道。孩子需大人抱坐。<br>
+    <strong>注意：</strong>恐高者慎选，风大时可能停运
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">10:00 - 12:00</div>
+  <div class="tl-title">成山头（天尽头）</div>
+  <div class="tl-desc">中国大陆最东端，海景壮观，步行约2小时</div>
+  <div class="tl-box">
+    <strong>攻略：</strong>
+    <ul style="margin-top:6px;">
+      <li>主要看点：天尽头碑、始皇庙、海景崖壁</li>
+      <li>步行路线较长，建议带推车</li>
+      <li>部分路段有台阶，需抱孩子通过</li>
+      <li>打卡拍照后不必走完全程，量力而行</li>
+    </ul>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">12:30</div>
+  <div class="tl-title">午餐</div>
+  <div class="tl-box">
+    <strong>推荐：</strong>景区附近简餐，快速吃完赶车<br>
+    <strong>预算：</strong>60～80元/人
+  </div>
+  <div class="rest-grid">
+    <div class="rest-card"><div class="rname">成山头景区餐厅</div><div>景区内</div><div class="rprice">人均70元</div><div>方便快速</div></div>
+    <div class="rest-card"><div class="rname">西霞口农家菜</div><div>景区附近</div><div class="rprice">人均60元</div><div>实惠</div></div>
+    <div class="rest-card"><div class="rname">成山镇饭店</div><div>成山镇上</div><div class="rprice">人均80元</div><div>选择多</div></div>
+  </div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">14:00</div>
+  <div class="tl-title">前往荣成站</div>
+  <div class="tl-desc">打车约40分钟</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">15:00 - 15:30</div>
+  <div class="tl-title">荣成站乘高铁返京</div>
+  <div class="tl-desc">约5小时到达北京，孩子可在车上睡觉</div>
+</div>
+
+<div class="tl-item">
+  <div class="tl-time">~20:30</div>
+  <div class="tl-title">抵达北京</div>
+</div>
+
+</div>
+
+<div class="tl-nap">&#128164; 儿童午睡安排：15:00起高铁途中睡觉，约2～3小时，到北京刚好醒</div>
+<div class="tl-tip">&#9888;&#65039; 注意事项：返程日行程不要安排太满，预留足够赶车时间。如果孩子前一天太累，摩天岭可以取消，直接去成山头。</div>
+</div>
+
+<!-- ===== 赶海攻略 ===== -->
+<div class="card" id="ganhai">
+<h2 class="section-title"><span class="icon">&#129408;</span> 赶海攻略（专题）</h2>
+
+<div class="ganhai-box">
+<h3 style="color:#006064;margin-bottom:10px;">赶海基本信息</h3>
+<table>
+<tr><th>项目</th><th>内容</th></tr>
+<tr><td>推荐地点</td><td>那香海附近海滩、西霞口海域礁石区、当地渔村滩涂</td></tr>
+<tr><td>最佳时间</td><td>退潮前后2小时（提前查当日潮汐表）</td></tr>
+<tr><td>推荐安排</td><td>Day2 下午 16:30～18:30</td></tr>
+<tr><td>可捡到</td><td>小螃蟹、海螺、蛤蜊、海星、小海鱼、海带</td></tr>
+</table>
+
+<h3 style="color:#006064;margin:16px 0 10px;">赶海装备</h3>
+<ul>
+  <li><strong>必备：</strong>小水桶、小铲子、小网兜</li>
+  <li><strong>鞋子：</strong>防滑涉水鞋（礁石区）或旧运动鞋</li>
+  <li><strong>防护：</strong>防晒霜、帽子、薄手套（防划伤）</li>
+  <li><strong>其他：</strong>湿巾、塑料袋（装湿衣物）、干毛巾</li>
+</ul>
+
+<h3 style="color:#006064;margin:16px 0 10px;">安全注意事项</h3>
+<ul>
+  <li>全程看护孩子，不要让孩子独自在礁石区行走</li>
+  <li>注意潮汐变化，涨潮时立即撤离</li>
+  <li>礁石区湿滑，小心脚下</li>
+  <li>不要翻动大石头，可能有海蜇等</li>
+  <li>捡到的海鲜如果不确定能否食用，拍照后放回</li>
+</ul>
+</div>
+</div>
+
+<!-- ===== 威海美食TOP10 ===== -->
+<div class="card" id="food-wh">
+<h2 class="section-title"><span class="icon">&#127858;</span> 威海必吃榜 TOP10</h2>
+
+<div class="food-rank">
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海肠捞饭 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      <div class="food-detail">威海第一特色，鲜嫩弹牙配米饭绝配。人均50～80元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">鲅鱼水饺 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      <div class="food-detail">胶东标志性美食，馅料鲜甜。儿童友好。人均40～60元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">韩式烤肉 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      <div class="food-detail">威海韩餐正宗，韩乐坊选择多。人均80～120元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海鲜面 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+      <div class="food-detail">海鲜汤底浓郁，面条劲道。儿童友好。人均30～50元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">蒸海鲜拼盘 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+      <div class="food-detail">扇贝、蛏子、蛤蜊等原汁原味。人均80～130元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">韩式炸鸡 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+      <div class="food-detail">韩乐坊特色，外酥里嫩。儿童最爱。人均40～60元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海蛎子煎 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+      <div class="food-detail">当地小吃，鸡蛋裹海蛎子煎至金黄。人均30～50元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">冷面 <span class="spot-stars">&#9733;&#9733;&#9733;&#9734;&#9734;</span></div>
+      <div class="food-detail">韩式冷面爽口开胃，夏天必点。人均20～30元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">石锅拌饭 <span class="spot-stars">&#9733;&#9733;&#9733;&#9734;&#9734;</span></div>
+      <div class="food-detail">锅巴香脆，配菜丰富。儿童友好。人均30～50元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海参小米粥 <span class="spot-stars">&#9733;&#9733;&#9733;&#9734;&#9734;</span></div>
+      <div class="food-detail">早餐首选，滋补养胃。人均30～50元</div>
+    </div>
+  </div>
+</div>
+
+<div class="spot-img tall" style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&h=500&fit=crop&q=80" alt="威海特色海鲜美食" loading="lazy"><div class="img-caption">示意图 · 威海海鲜美食（图源 Unsplash）</div></div>
+</div>
+
+<!-- ===== 荣成美食TOP10 ===== -->
+<div class="card" id="food-rc">
+<h2 class="section-title"><span class="icon">&#127863;</span> 荣成必吃榜 TOP10</h2>
+
+<div class="food-rank">
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海胆蒸蛋 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      <div class="food-detail">荣成最鲜一口，海胆+鸡蛋滑嫩入口。儿童适合。人均40～60元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海菜包子 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      <div class="food-detail">荣成特色面食，海菜+猪肉馅鲜香。儿童友好。人均15～25元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">梭子蟹 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+      <div class="food-detail">6月正当季，清蒸最鲜。人均60～100元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海鲜面 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+      <div class="food-detail">海鲜熬底，面条手擀。儿童友好。人均25～40元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">蒜蓉粉丝扇贝 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+      <div class="food-detail">蒜香+粉丝+鲜扇贝，经典搭配。人均30～50元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">鲍鱼 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+      <div class="food-detail">当地鲍鱼价格实惠，清蒸或蒜蓉。人均40～70元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海蛎子豆腐汤 <span class="spot-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+      <div class="food-detail">鲜美暖胃，嫩豆腐配海蛎子。人均20～30元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">爬虾（皮皮虾）<span class="spot-stars">&#9733;&#9733;&#9733;&#9734;&#9734;</span></div>
+      <div class="food-detail">清蒸或椒盐，肉质饱满。人均50～80元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">海肠炒韭菜 <span class="spot-stars">&#9733;&#9733;&#9733;&#9734;&#9734;</span></div>
+      <div class="food-detail">经典胶东家常菜，鲜香下饭。人均30～40元</div>
+    </div>
+  </div>
+  <div class="food-rank-item">
+    <div class="food-info">
+      <div class="food-name">鱼锅饼子 <span class="spot-stars">&#9733;&#9733;&#9733;&#9734;&#9734;</span></div>
+      <div class="food-detail">玉米饼贴锅边，配炖鱼一起吃，渔家风味。人均40～60元</div>
+    </div>
+  </div>
+</div>
+
+<div class="spot-img tall" style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=500&fit=crop&q=80" alt="荣成特色海鲜美食" loading="lazy"><div class="img-caption">示意图 · 荣成海鲜美食（图源 Unsplash）</div></div>
+</div>
+
+<!-- ===== 酒店推荐 ===== -->
+<div class="card" id="hotel">
+<h2 class="section-title"><span class="icon">&#127976;</span> 酒店推荐</h2>
+
+<h3 class="sub-title">威海住宿（Day1 住1晚）</h3>
+<p style="font-size:13px;color:var(--text-secondary);margin-bottom:10px;">推荐区域：韩乐坊/威海站附近，方便晚上逛夜市、次日出发</p>
+
+<div class="hotel-list">
+
+<div class="hotel-card recommended">
+  <div>
+    <div class="hotel-name">威海铂丽斯国际大酒店</div>
+    <div class="hotel-meta">韩乐坊步行5分钟 &nbsp;|&nbsp; 亲子友好</div>
+    <div class="hotel-pros">优势：位置极好，步行可达韩乐坊；房间较新；有亲子房型</div>
+    <div class="hotel-cons">缺点：旺季价格偏高；停车位紧张</div>
+  </div>
+  <div style="text-align:right;">
+    <div class="hotel-price">380～480<small>元/晚</small></div>
+    <span class="tag tag-s">首选</span>
+  </div>
+</div>
+
+<div class="hotel-card">
+  <div>
+    <div class="hotel-name">威海蓝天宾馆</div>
+    <div class="hotel-meta">威海站附近 &nbsp;|&nbsp; 经济实惠</div>
+    <div class="hotel-pros">优势：距火车站近，出行方便；价格友好</div>
+    <div class="hotel-cons">缺点：设施偏旧；隔音一般</div>
+  </div>
+  <div style="text-align:right;">
+    <div class="hotel-price">280～350<small>元/晚</small></div>
+    <span class="tag tag-rec">备选</span>
+  </div>
+</div>
+
+<div class="hotel-card">
+  <div>
+    <div class="hotel-name">全季酒店（威海韩乐坊店）</div>
+    <div class="hotel-meta">韩乐坊商圈 &nbsp;|&nbsp; 品质连锁</div>
+    <div class="hotel-pros">优势：连锁品质稳定；位置好；早餐不错</div>
+    <div class="hotel-cons">缺点：房间偏小；无特色亲子设施</div>
+  </div>
+  <div style="text-align:right;">
+    <div class="hotel-price">350～450<small>元/晚</small></div>
+    <span class="tag tag-rec">备选</span>
+  </div>
+</div>
+
+</div>
+
+<div class="spot-img"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=400&fit=crop&q=80" alt="威海酒店" loading="lazy"><div class="img-caption">示意图 · 威海住宿参考（图源 Unsplash）</div></div>
+
+<h3 class="sub-title" style="margin-top:24px;">荣成住宿（Day2、Day3 住2晚）</h3>
+<p style="font-size:13px;color:var(--text-secondary);margin-bottom:10px;">推荐区域：西霞口/成山头附近，靠近Day3核心景点群，减少车程</p>
+
+<div class="hotel-list">
+
+<div class="hotel-card recommended">
+  <div>
+    <div class="hotel-name">西霞口大酒店</div>
+    <div class="hotel-meta">西霞口景区内 &nbsp;|&nbsp; 距神雕山10分钟</div>
+    <div class="hotel-pros">优势：景区内位置绝佳；去神雕山/海驴岛/成山头都近；有家庭房</div>
+    <div class="hotel-cons">缺点：旺季需提前预订；餐饮选择相对少</div>
+  </div>
+  <div style="text-align:right;">
+    <div class="hotel-price">400～500<small>元/晚</small></div>
+    <span class="tag tag-s">首选</span>
+  </div>
+</div>
+
+<div class="hotel-card">
+  <div>
+    <div class="hotel-name">荣成石岛赤山大酒店</div>
+    <div class="hotel-meta">荣成市区 &nbsp;|&nbsp; 设施完善</div>
+    <div class="hotel-pros">优势：设施新；周边餐饮便利；价格适中</div>
+    <div class="hotel-cons">缺点：距西霞口景区约40分钟车程</div>
+  </div>
+  <div style="text-align:right;">
+    <div class="hotel-price">300～400<small>元/晚</small></div>
+    <span class="tag tag-rec">备选</span>
+  </div>
+</div>
+
+<div class="hotel-card">
+  <div>
+    <div class="hotel-name">那香海度假公寓</div>
+    <div class="hotel-meta">那香海景区 &nbsp;|&nbsp; 海景房</div>
+    <div class="hotel-pros">优势：海景房；靠近那香海沙滩；适合亲子度假氛围</div>
+    <div class="hotel-cons">缺点：距西霞口景区约35分钟；公寓式服务不如酒店</div>
+  </div>
+  <div style="text-align:right;">
+    <div class="hotel-price">350～500<small>元/晚</small></div>
+    <span class="tag tag-rec">备选</span>
+  </div>
+</div>
+
+<div class="hotel-card">
+  <div>
+    <div class="hotel-name">成山头附近民宿</div>
+    <div class="hotel-meta">成山镇 &nbsp;|&nbsp; 渔家风情</div>
+    <div class="hotel-pros">优势：价格便宜；体验渔家生活；老板可能提供赶海指导</div>
+    <div class="hotel-cons">缺点：设施简单；卫生条件参差不齐；需提前沟通确认</div>
+  </div>
+  <div style="text-align:right;">
+    <div class="hotel-price">200～350<small>元/晚</small></div>
+    <span class="tag tag-opt">经济</span>
+  </div>
+</div>
+
+</div>
+
+<div class="spot-img"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=400&fit=crop&q=80" alt="荣成酒店" loading="lazy"><div class="img-caption">示意图 · 荣成住宿参考（图源 Unsplash）</div></div>
+</div>
+
+<!-- ===== 预算明细 ===== -->
+<div class="card" id="budget">
+<h2 class="section-title"><span class="icon">&#128176;</span> 预算明细</h2>
+
+<table>
+<tr><th>项目</th><th>明细</th><th>预算</th></tr>
+<tr><td><strong>高铁</strong></td><td>北京⇄威海/荣成 × 2大1小</td><td>1,800～2,200元</td></tr>
+<tr><td><strong>酒店</strong></td><td>威海1晚 + 荣成2晚（300～500元/晚）</td><td>900～1,500元</td></tr>
+<tr><td><strong>门票</strong></td><td>神雕山 + 海驴岛 + 成山头 + 摩天岭</td><td>600～1,000元</td></tr>
+<tr><td><strong>餐饮</strong></td><td>4天早中晚餐（人均60～120元/餐）</td><td>1,000～1,500元</td></tr>
+<tr><td><strong>当地交通</strong></td><td>打车/网约车（约8～10次）</td><td>300～600元</td></tr>
+<tr><td><strong>其他</strong></td><td>零食、沙滩玩具、纪念品等</td><td>100～200元</td></tr>
+</table>
+
+<div class="budget-total">
+  <div style="font-size:14px;color:var(--success);margin-bottom:4px;">总预算（2大1小）</div>
+  <div class="amount">4,700 ～ 7,000 元</div>
+  <div style="font-size:12px;color:var(--text-secondary);margin-top:4px;">建议准备 6,000元 左右</div>
+</div>
+
+<div class="tl-tip" style="margin-top:14px;">
+  &#128161; 省钱建议：① 西霞口景区有联票（神雕山+海驴岛+成山头+摩天岭），比单买便宜约30%；② 酒店提前在平台比价预订；③ 海鲜去市场买、找餐厅加工比直接点菜便宜。
+</div>
+</div>
+
+<!-- ===== 装备清单 ===== -->
+<div class="card" id="equip">
+<h2 class="section-title"><span class="icon">&#127890;</span> 装备清单</h2>
+<div class="equip-grid">
+  <div class="equip-box">
+    <h4>儿童用品</h4>
+    <ul>
+      <li>推车（景区必备）</li>
+      <li>水杯 + 零食</li>
+      <li>备用衣物 ×2套</li>
+      <li>湿巾 + 纸巾</li>
+      <li>儿童防晒霜</li>
+      <li>小毯子（高铁/车上盖）</li>
+    </ul>
+  </div>
+  <div class="equip-box">
+    <h4>海边 + 赶海用品</h4>
+    <ul>
+      <li>防晒霜（成人+儿童）</li>
+      <li>防晒帽 + 墨镜</li>
+      <li>沙滩玩具（铲子桶）</li>
+      <li>防滑拖鞋 / 涉水鞋</li>
+      <li>小水桶 + 小网兜</li>
+      <li>薄手套（赶海防划）</li>
+      <li>干毛巾 ×2条</li>
+    </ul>
+  </div>
+  <div class="equip-box">
+    <h4>通用物品</h4>
+    <ul>
+      <li>手机 + 充电器 + 充电宝</li>
+      <li>身份证 + 儿童证件</li>
+      <li>常用药品（退烧/腹泻/创可贴）</li>
+      <li>驱蚊液</li>
+      <li>塑料袋（装湿衣物）</li>
+      <li>火腿肠（喂海鸥用）</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- ===== 雨天备用方案 ===== -->
+<div class="card" id="rain">
+<h2 class="section-title"><span class="icon">&#127782;&#65039;</span> 雨天备用方案</h2>
+
+<div class="rain-plan">
+<h4 style="color:#0a58ca;margin-bottom:8px;">如果遇到下雨天</h4>
+<div class="rain-cols">
+  <div>
+    <h5 style="color:var(--danger);font-size:14px;margin-bottom:6px;">需取消 / 推迟</h5>
+    <ul style="font-size:13px;">
+      <li>海驴岛（风浪大停航）</li>
+      <li>那香海沙滩（体验差）</li>
+      <li>赶海活动（不安全）</li>
+      <li>火炬八街（拍照效果差）</li>
+    </ul>
+  </div>
+  <div>
+    <h5 style="color:var(--success);font-size:14px;margin-bottom:6px;">可替换为</h5>
+    <ul style="font-size:13px;">
+      <li>神雕山动物园（有室内区域，小雨可去）</li>
+      <li>荣成/威海商场逛街</li>
+      <li>室内儿童乐园</li>
+      <li>酒店亲子活动 / 休息</li>
+      <li>海鲜市场逛吃</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<div class="notice" style="margin-top:14px;">
+  <strong>重要提醒：</strong>出发前一天再次确认天气预报。如果预报有大雨或台风，海驴岛会停航，需要调整Day3行程。建议将神雕山和海驴岛的顺序灵活调整，优先安排天气好的日子去海驴岛。
+</div>
+</div>
+
+<!-- ===== Footer ===== -->
+<div class="footer">
+  <strong>威海荣成4天3晚亲子旅行作战手册</strong> V7<br>
+  可直接按时间执行 &middot; 不需要二次查攻略 &middot; 兼顾亲子体验与效率<br>
+  <span style="opacity:.6;">建议出发前3天打印或保存到手机离线查看</span>
+</div>
+
+</div>
+</body>
+</html>
